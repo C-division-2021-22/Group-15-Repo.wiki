@@ -1,6 +1,6 @@
 
 
-#Welcome to the Group-15 wiki page
+**Introduction to Team 15**
 
 |SI.NO|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
 |----|---------|------|-------|-----|-----|
