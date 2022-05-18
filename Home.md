@@ -1,6 +1,6 @@
 
 
-#Welcome to the Group-15-Repo wiki
+#Welcome to the Group-15 wiki page
 
 |SI.NO|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
 |----|---------|------|-------|-----|-----|
