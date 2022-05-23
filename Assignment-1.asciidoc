@@ -1,1 +1,1 @@
-.bhub
+bhub
