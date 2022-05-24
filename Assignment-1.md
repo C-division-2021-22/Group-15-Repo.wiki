@@ -1,3 +1,3 @@
-# Interaction with the client
+ _**Interaction with the client**_
 ***
 
