@@ -15,12 +15,12 @@
 |2.|What should be the size of the model?|Portable|Objective|
 |3.|Should the model be automatic?|Yes|Function|
 |4.|Should the model be controlled from mobile|No|Objective|
-|5.|should the model fold tshirts and shirts?|only tshirts|obejective|
+|5.|should the model fold tshirts and shirts?|only tshirts|obejctive|
 |6.|should the model fold pants?|No|constrain|
 |7.|should the model keep the folded tshirt there itself?|Yes|function|
 |8.|should the model have a conveyer belt to keep the folded tshirt?|No|constrain|
 |9.|should the model fold tshirt vertically or horizontaly?|horizontaly|function|
-|10.|sholud the model have a LED disply?|if in bujet then yes|function|
+|10.|sholud the model have a LED disply?|if in budjet then yes|function|
 
 
 ***
@@ -28,7 +28,12 @@
 Table:2
 |SI.No|Obejctives|
 |----|------------|
-
+|1.|portable|
+|2.|fold tshirts|
+|3.|user friendly|
+|4.|regulated power supply|
+|5.|backup for 3 hours|
+|6.|adults tshirts|
 ### 1.1.1 Updated Problem Statement according to the clients objectives
 ***
 
