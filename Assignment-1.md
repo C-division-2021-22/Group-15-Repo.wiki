@@ -28,13 +28,14 @@
 Table:2
 |SI.No|Obejctives|
 |----|------------|
-|1.|portable|
-|2.|fold tshirts|
-|3.|user friendly|
-|4.|regulated power supply|
-|5.|backup for 3 hours|
-|6.|adults tshirts|
+|1.|Portable|
+|2.|Fold tshirts|
+|3.|User friendly|
+|4.|Regulated power supply|
+|5.|Backup for 3 hours|
+|6.|Adults tshirts|
 ### 1.1.1 Updated Problem Statement according to the clients objectives
+_Design a portable user friendly cloth folding machine which folds adults tshirts and which runs on a regulated power supply and should have a backup of 3hrs._ 
 ***
 
 ### 1.2 Identifying Clients Constrains
