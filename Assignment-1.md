@@ -50,7 +50,7 @@ Table:3
 
 Table:3
 |SI.No|Functions|
-|----|------------|
+|----|---------|
 ***
 ### Final problem statement based on clients objectives,constrains,functions.
 **_Design a user friendly fully automatic portable cloth folding machine which can fold t-shirts once at a time and should maintain the standards of hygiene. The size of the machine should be 2.5x2.5x1.5 (in feet) The machine should display the start and end of the process. The machine should run on a continuous power supply and should have a backup of 3hrs.The whole cost of the machine should not exceed than 3000 rupees._**
