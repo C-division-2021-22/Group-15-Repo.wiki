@@ -21,6 +21,14 @@
 |8.|should the model have a conveyer belt to keep the folded tshirt?|No|constrain|
 |9.|should the model fold tshirt vertically or horizontaly?|horizontaly|function|
 |10.|sholud the model have a LED disply?|if in budjet then yes|function|
+|11|should the model be user firendly?|Yes|function|
+|12.|how many tshirts must be folded at once?|1|function|
+|13.|what should be the maximum weight of the machine?|<5kg|function|
+|14.|what more features do you expect?|it should have LED lighting to show start and completion of the process|function|
+|15.|should the machine work on a regulated power supply?|Yes|function|
+
+
+v
 
 
 ***
