@@ -1,6 +1,14 @@
 # Morphological Chart
 |SI.NO|SubFunctions|Means 1|Means 2|Means 3|Means 4|
 |------|------|---------|-------|-----|------|
+| 1.|| display| 
+| 2.|| |  |  |  |  |
+
+| 3.|
+|4 .|
+| 5.|
+
+
 
 
 
