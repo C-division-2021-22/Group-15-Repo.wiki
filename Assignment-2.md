@@ -25,8 +25,8 @@
 ## Selection of means for each concept
 |SI.NO|SubFunctions|Concept 1|concept 2|concept 3|concept 4|
 |------|------|---------|-------|-----|------|
-|1.|Display|Lcd|Led|
-|2.|Robotic arm|Acryllic sheat|Cardboard|
-|3.|Movement(motors)|MG998,SG90|MG998|
-|4.|IC|Ardino UNO|Ardino nano|
-|5.|communication|HC-05|HC-06|
+|1.|Display|Lcd|Led|Led bulds|
+|2.|Robotic arm|Acryllic sheat|Cardboard|foam board|3D print material|
+|3.|Movement(motors)|MG998,SG90|MG998|nema8|nema11|
+|4.|IC|Ardiuno UNO|Ardiuno nano|Ardiuno UNO|aurdiuno2650|
+|5.|communication|HC-05|HC-06|JY-MUC|RN-42|
