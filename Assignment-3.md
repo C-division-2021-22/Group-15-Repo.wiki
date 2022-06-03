@@ -7,9 +7,9 @@
 | 4.| use of standard parts|8 |2|datum | | | |
 |5. |cost | 5| -2| datum| | |
 | 6.|aesthetics | 6|1| datum| | | |
-|7.| positive score| | | | | |
-|8.|negative score| | | | | |
-|9.|total|| | | | | |
+|7.| positive score| |50 | | | |
+|8.|negative score| |-10 | | | |
+|9.|total| |40 | | | |
 
 
 
