@@ -8,8 +8,10 @@
 |5. |cost | 5| -2| datum| | |
 | 6.|aesthetics | 6|1| datum| | | |
 |7.| positive score| | | | | |
-|8.|negative score|
-|9.|total|
+|8.|negative score| | | | | |
+
+|9.|total|| | | | | |
+
 
 
 
