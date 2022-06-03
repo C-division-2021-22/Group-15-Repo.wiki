@@ -55,7 +55,7 @@ Table:3
 |2.| no conveyer belt|
 |3.| 1|
 |4.| 4 kg weight|
-|5.| size 3*3*4|
+|5.| size 3x3x4|
 
 
 
