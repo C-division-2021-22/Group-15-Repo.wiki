@@ -15,20 +15,20 @@
 |2.|What should be the size of the model?|Portable|Objective|
 |3.|Should the model be automatic?|Yes|Function|
 |4.|Should the model be controlled from mobile|No|Objective|
-|5.|should the model fold tshirts and shirts?|only tshirts|obejctive|
-|6.|should the model fold pants?|No|constrain|
-|7.|should the model keep the folded tshirt there itself?|Yes|function|
-|8.|should the model have a conveyer belt to keep the folded tshirt?|No|constrain|
-|9.|should the model fold tshirt vertically or horizontaly?|horizontaly|function|
-|10.|sholud the model have a LED disply?|if in budjet then yes|function|
-|11|should the model be user firendly?|Yes|function|
-|12.|how many tshirts must be folded at once?|1|function|
-|13.|what should be the maximum weight of the machine?|<5kg|function|
-|14.|what more features do you expect?|it should have LED lighting to show start and completion of the process|function|
-|15.|should the machine work on a regulated power supply?|Yes|function|
-|16.|should the machine have a backup?|yes|objective|
-|17.|should the machine fold all sizes of tshirt?|specific on kids tshirt|function|
-|18.|do you have any specific size for the model?|3x3x4|constraint|
+|5.|Should the model fold tshirts and shirts?|Only tshirts|Obejctive|
+|6.|Should the model fold pants?|No|Constrain|
+|7.|Should the model keep the folded tshirt there itself?|Yes|Function|
+|8.|Should the model have a conveyer belt to keep the folded tshirt?|No|Constrain|
+|9.|Should the model fold tshirt vertically or horizontaly?|Horizontaly|Function|
+|10.|Sholud the model have a LED disply?|If in budjet then yes|Function|
+|11|Should the model be user firendly?|Yes|Function|
+|12.|How many tshirts must be folded at once?|1|Function|
+|13.|What should be the maximum weight of the machine?|<5kg|Function|
+|14.|What more features do you expect?|It should have LED lighting to show start and completion of the process|Function|
+|15.|Should the machine work on a regulated power supply?|Yes|Function|
+|16.|Should the machine have a backup?|Yes|Objective|
+|17.|Should the machine fold all sizes of tshirt?|Specific on kids tshirt|Function|
+|18.|Do you have any specific size for the model?|3x3x4|Constraint|
 
 
 
@@ -75,11 +75,11 @@ start
 Table:3
 |SI.No|Functions|
 |----|---------|
-|1.|automatic|
+|1.|Automatic|
 |2.|keep folded tshirt|
-|3.|horizontally folding|
+|3.|Horizontally folding|
 |4.|LED,hygeinic|
-|5.|kids tshirt|
+|5.|Kids tshirt|
 ***
 ### Final problem statement based on clients objectives,constrains,functions.
 **_Design a user friendly fully automatic portable cloth folding machine which can fold t-shirts once at a time and should maintain the standards of hygiene. The size of the machine should be 2.5x2.5x1.5 (in feet) The machine should display the start and end of the process. The machine should run on a continuous power supply and should have a backup of 3hrs.The whole cost of the machine should not exceed than 3000 rupees._**
