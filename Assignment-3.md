@@ -1,4 +1,4 @@
-# Assigneing Weights to objectives
+# Assigning Weights to objectives
 |SI.NO|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |------|-----------|---------|-------|--------|------|------|
 |1. | safety|5 |1 | datum|1 | -1|
