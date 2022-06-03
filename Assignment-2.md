@@ -28,5 +28,5 @@
 |1.|Display|Lcd|Led|Led bulds|
 |2.|Robotic arm|Acryllic sheat|Cardboard|foam board|3D print material|
 |3.|Movement(motors)|MG998,SG90|MG998|nema8|nema11|
-|4.|IC|Ardiuno UNO|Ardiuno nano|Ardiuno UNO|aurdiuno2650|
+|4.|IC|Ardiuno UNO|Ardiuno nano|Ardiuno UNO|Ardiuno2650|
 |5.|communication|HC-05|HC-06|JY-MUC|RN-42|
