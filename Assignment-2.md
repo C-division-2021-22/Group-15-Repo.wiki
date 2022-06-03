@@ -1,12 +1,11 @@
 # Morphological Chart
 |SI.NO|SubFunctions|Means 1|Means 2|Means 3|Means 4|
 |------|------|---------|-------|-----|------|
-| 1.|| display| 
-| 2.|| |  |  |  |  |
-
-| 3.|
-|4 .|
-| 5.|
+| 1.|| display| LCD|LED |  LED bulbs|  |
+| 2.|| robotic arm| cardboard |acrylic sheets  | foam board | 3D print material |
+| 3.| | |  |  |  |  |
+|4 .|| |  |  |  |  |
+| 5.|| |  |  |  |  |
 
 
 
