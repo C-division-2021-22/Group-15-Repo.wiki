@@ -56,7 +56,7 @@ Table:3
 |3.| 1|
 |4.| 4 kg weight|
 |5.| size 3x3x4|
-|5.| 
+ 
 
 
 
