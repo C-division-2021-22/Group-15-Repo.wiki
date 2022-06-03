@@ -4,9 +4,9 @@
 |1. | safety|5 |1 | datum| | |
 |2. |ease of use |8 | 2| datum| | |
 |3. | portability|7 | 1|datum | | |
-| 4.| use of standard parts|8 |datum | | | |
-|5. |cost | 5| | datum| | |
-| 6.|aesthetics | 6| datum| | | |
+| 4.| use of standard parts|8 |2|datum | | | |
+|5. |cost | 5| -2| datum| | |
+| 6.|aesthetics | 6|1| datum| | | |
 
 
 
