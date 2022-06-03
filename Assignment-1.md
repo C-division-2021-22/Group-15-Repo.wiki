@@ -51,6 +51,16 @@ _Design a portable user friendly cloth folding machine which folds adults tshirt
 Table:3
 |SI.No|Constrains|
 |----|------------|
+|1.| 3000|
+|2.| no conveyer belt|
+|3.| 1|
+|4.| 4 kg weight|
+|5.| size 3*3*4|
+
+
+
+
+
 
 ### 1.2.1 Updated Problem Statement according to the clients objectives,constrains.
 ***
