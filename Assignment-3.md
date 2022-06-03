@@ -1,6 +1,13 @@
 # Assigneing Weights to objectives
 |SI.NO|Obectives|Weights|
 |------|------|---------|
+|1.|safety|5|
+|2.|ease of use|8|
+|3.|portability|7|
+|4.|use of standard parts|8|
+|5.|cost|5|
+|6.|asthetic|8|
+
 
 
 
