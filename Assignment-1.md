@@ -26,6 +26,11 @@
 |13.|what should be the maximum weight of the machine?|<5kg|function|
 |14.|what more features do you expect?|it should have LED lighting to show start and completion of the process|function|
 |15.|should the machine work on a regulated power supply?|Yes|function|
+|16.|should the machine have a backup?|yes|objective|
+|17.|should the machine fold all sizes of tshirt?|specific on kids tshirt|function|
+|18.|do you have any specific size for the model?|3x3x4|constraint|
+
+
 
 
 v
