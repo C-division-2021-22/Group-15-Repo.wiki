@@ -1,4 +1,13 @@
-# Assigning Weights to objectives
+#Product Designs
+
+
+_Design1_
+
+Bhuvan.Budavi
+
+
+
+## Assigning Weights to Designs
 |SI.NO|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |------|-----------|---------|-------|--------|------|------|
 |1. | Safety|5 |1 | Datum|1 | -1|
